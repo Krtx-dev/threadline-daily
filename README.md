@@ -19,4 +19,4 @@ Open the local URL shown by Vite. `npm run build` checks TypeScript and produces
 
 ## Credits
 
-Game concept, puzzle generator, and implementation were created for this entry. Typography uses Google Fonts: DM Sans and DM Serif Display, licensed under the SIL Open Font License. The interface is code-native; the design concept image is not part of the shipped game.
+Game concept, puzzle generator, and implementation were created for this entry. Typography uses Google Fonts: DM Sans and DM Serif Display, licensed under the SIL Open Font License. The interface is code-native. The Devpost promotional thumbnail in `assets/` was created with OpenAI image generation and is not part of the playable game.
